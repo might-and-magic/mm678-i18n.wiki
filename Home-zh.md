@@ -14,10 +14,10 @@
 MM678 Merged.zip是整合版文件，MM678 Patch 08.10.2019.zip是后来补充的更新文件。解压MM678 Merged.zip，再解压MM678 Patch 08.10.2019.zip将这些文件复制到前者解压出来的文件夹中，覆盖原文件即可。
 
 ## 语言包下载地址
-GitHub或百度网盘任选。最新简体中文语言文件版本号：v1.2
+GitHub或百度网盘任选。最新简体中文语言文件版本号：v1.2.1
 ### GitHub下载
-* [MM8_GrayFace_zh_CN.zip（魔法门678整合版简体中文汉化包）](https://github.com/might-and-magic/mm678-i18n/releases/download/1.2/MM8_GrayFace_zh_CN.zip)
-* [MMMerge_zh_CN.zip（魔法门8灰脸补丁简体中文汉化包）](https://github.com/might-and-magic/mm678-i18n/releases/download/1.2/MMMerge_zh_CN.zip)
+* [MM8_GrayFace_zh_CN.zip（魔法门678整合版简体中文汉化包）](https://github.com/might-and-magic/mm678-i18n/releases/download/1.2.1/MM8_GrayFace_zh_CN.zip)
+* [MMMerge_zh_CN.zip（魔法门8灰脸补丁简体中文汉化包）](https://github.com/might-and-magic/mm678-i18n/releases/download/1.2.1/MMMerge_zh_CN.zip)
 ### 百度网盘下载
 [百度网盘链接](https://pan.baidu.com/s/1WlMmiIiv8t45FccP94_fUw)（长期链接，更新了的话还是在这个链接里面下载。整合版及MM8的汉化包都在里面）。提取码：wxd3
 
@@ -118,7 +118,7 @@ Ctrl+F1打开控制台
 
    在MM6、7、8的三个大陆之间传送，需要在特定的传送点施展时空之门魔法，以开启大陆间传送模式。每个大陆都有一些特定的传送点，需要找找。
 
-1. **为什么总是下雪？怪物怎么那么强？**
+1. **整合版为什么总是下雪？怪物怎么那么强？**
 
    可以在游戏中的设置里关闭“天气效果”和“怪物强化”。（默认均开启，游戏开始时是1月，常下雪；怪物随着队员等级的增强而增强）
 
@@ -144,6 +144,7 @@ Ctrl+F1打开控制台
 * [2020-02-03] v1.1：修复了.str中字串过长进入地图跳出的问题；Global.txt里的翻译修正
 * [2020-02-04] v1.1.1：修复了setPlayerName()的问题；主题和选项画面、三大陆图等加中文，MM8 logo换掉；解决翡翠岛上NPC对话无法翻译的问题
 * [2020-02-12] v1.2：统一职业、技能、属性、魔法、生物、物品、词缀、地图等的翻译；全部译完；MM6翻译使用“完美版”；NPCText.txt根据整合版修改；修复了mm?lang.ini中的中文的显示问题；MM8Setup.Exe的汉化和修图
+* [2020-02-12] v1.2.1：修复文字中的“{}”符号
 
 ## 截图
 ![魔法门678整合版简体中文版截图0](https://github.com/might-and-magic/mm678-i18n/raw/master/doc/img/mmerge_zhcn_0.jpg)
