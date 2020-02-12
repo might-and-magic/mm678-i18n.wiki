@@ -47,8 +47,8 @@ DBCS.setPlayerName(2, "佐尔丹")
 
 对于专有名词，您可以查阅魔法门6、7、8和整合版的简体、繁体、英文所有版本的所有专有名词对照表：[mm678allzhversiontrans.xlsx Excel文件下载](https://github.com/might-and-magic/mm678-i18n/raw/master/translation-reference/zh/mm678allzhversiontrans.xlsx)
 
-## 技术事宜
-代码请见[魔法门678语言包（mm678-i18n）的GitHub repo](https://github.com/might-and-magic/mm678-i18n)。用我的一个[Python脚本CSV2PO](https://github.com/tomchen/csv2po)从Tab分隔的表格文件提取字符串转为gettext的.po（在[3_i18n文件夹](https://github.com/might-and-magic/mm678-i18n/tree/master/3_i18n)中，.po可用[Poedit编辑器](https://poedit.net/)查看和编辑）和相关文件，整理后转换回表格文件。
+## 技术
+代码请见[魔法门678语言包（mm678-i18n）的GitHub repo](https://github.com/might-and-magic/mm678-i18n)。用我的一个[Python脚本CSV2PO](https://github.com/tomchen/csv2po)从Tab分隔的表格文件提取字符串转为gettext的.po（在[3_i18n文件夹](https://github.com/might-and-magic/mm678-i18n/tree/master/3_i18n)中，.po可用[Poedit编辑器](https://poedit.net/)查看和编辑）和相关文件，整理后转换回表格文件。详细Python代码见主目录和tools目录下的.py文件。使GrayFace补丁的魔法门支持双字节字符的脚本为[FNT_DBCS.lua](https://github.com/might-and-magic/mm678-i18n/blob/master/DBCS/FNT_DBCS.lua)。关于如何将普通点阵字体转化为魔法门6、7、8和英雄无敌3的.fnt字体文件，请见[FNT Generator项目](https://github.com/might-and-magic/fnt-generator)。
 
 ## 其他常见问题解答
 1. **魔法门6、7、8正版游戏在哪里下载？**
@@ -135,9 +135,14 @@ DBCS.setPlayerName(2, "佐尔丹")
 * [2020-02-12] v1.2：统一职业、技能、属性、魔法、生物、物品、词缀、地图等的翻译；全部译完；MM6翻译使用“完美版”；NPCText.txt根据整合版修改；修复了mm?lang.ini中的中文的显示问题；MM8Setup.Exe的汉化和修图
 
 ## 截图
-
+![魔法门678整合版简体中文版截图0](https://github.com/might-and-magic/mm678-i18n/raw/master/doc/img/mmerge_zhcn_0.jpg)
+![魔法门678整合版简体中文版截图1](https://github.com/might-and-magic/mm678-i18n/raw/master/doc/img/mmerge_zhcn_1.jpg)
+![魔法门678整合版简体中文版截图2](https://github.com/might-and-magic/mm678-i18n/raw/master/doc/img/mmerge_zhcn_2.jpg)
 
 ## Todo
 * 怪物强化公式再换换？
 * 中文视频可能放进来？
 * 魔法门7、6的灰脸补丁的简体中文汉化包，以及全部的繁体汉化包
+
+## 版权
+版权声明见[LICENSE文件](https://github.com/might-and-magic/mm678-i18n/blob/master/LICENSE)：代码使用MIT License；魔法门游戏文件版权属育碧公司，合理使用，不含游戏主体；GrayFace的补丁和工具见[其LICENSE文件](https://github.com/might-and-magic/mm678-i18n/blob/master/LICENSE)。
