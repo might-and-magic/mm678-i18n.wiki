@@ -11,7 +11,7 @@
 ## 魔法门678整合版的下载地址和使用方法
 [魔法门678整合版英文讨论原帖](https://www.celestialheavens.com/forum/10/16657)（内有具体介绍和MEGA网盘下载）；[贴吧网友1qwop0上传](https://tieba.baidu.com/p/6038711539)在了百度网盘（[进入网盘](https://pan.baidu.com/s/1PxPHLD0wyNrMgUjLQrc8PA)；提取码：j6xv）方便国内玩家下载。
 
-MM678 Merged.zip是整合版文件，MM678 Patch 08.10.2019.zip是后来补充的更新文件。解压MM678 Merged.zip，再解压MM678 Patch 08.10.2019.zip将这些文件复制到前者解压出来的文件夹中，覆盖原文件即可。
+MM678 Merged.zip是整合版文件（更新于2019年9月22日，之前的必须重新下载），MM678 Patch 08.10.2019.zip是后来补充的更新文件（更新于2019年10月8日，之前的必须重新下载）。解压MM678 Merged.zip，再解压MM678 Patch 08.10.2019.zip将这些文件复制到前者解压出来的文件夹中，覆盖原文件即可。
 
 ## 语言包下载地址
 GitHub或百度网盘任选。最新简体中文语言文件版本号：v1.2.1
@@ -24,7 +24,7 @@ GitHub或百度网盘任选。最新简体中文语言文件版本号：v1.2.1
 ## 语言包使用方法
 
 * 魔法门678整合版是基于GrayFace补丁和MMExtension的，所以就直接使用这个语言包
-* 魔法门8的任何语言版本原版，装上[GrayFace补丁](https://grayface.github.io/mm/#GrayFace-MM8-Patch)后，还要再装[MMExtension](https://grayface.github.io/mm/#MMExtension+MMEditor)，然后再使用这个语言包
+* 魔法门8的任何语言版本原版，装上[GrayFace补丁](https://grayface.github.io/mm/#GrayFace-MM8-Patch)后，还要再装[MMExtension](https://grayface.github.io/mm/#MMExtension+MMEditor)，如需背景音乐还要将.mp3或.wav音乐文件放入Music文件夹，然后再使用这个语言包
 
 使用语言包：解压全部文件，复制到游戏文件夹，覆盖原文件即可
 
@@ -110,7 +110,7 @@ Ctrl+F1打开控制台
    以上均为默认快捷键。另外快速读取游戏功能默认没有快捷键。上述这些功能都可以在mm8.ini（或6、7）文件中修改快捷键。
    
    * 滚轮向上/下滚动：向上/下飞（飞行魔法施展时）
-   * CTRL+F1：控制台（开发者搞代码用的，也可“作弊”）
+   * CTRL+F1：控制台（开发者搞代码用的，也可“作弊”，MM6、7、8需要MMExtension）
 
    原版的快捷键一览表，请查阅正版游戏的说明书，或者是网上的攻略、电子书等。MM7、8和整合版游戏中也有键盘设置，可以查看所有快捷键，并更改它们。
 
