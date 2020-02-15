@@ -1,7 +1,7 @@
 # 魔法门678语言包
 高清硬3D的魔法门678整合版以及魔法门6、7、8的GrayFace灰脸补丁的简体中文汉化包（以及其他语言包）
 
-（目前暂时仅有整合版和8的简体中文）
+（目前暂时仅有魔法门678整合版和打了灰脸补丁的魔法门8的简体中文）
 
 ## 灰脸补丁和魔法门678整合版是什么
 魔法门GrayFace补丁（灰脸补丁）是由网名GrayFace的俄罗斯网友制作的分别针对魔法门6、7、8的三个补丁。补丁修正了bug，增强了游戏，可以鼠标视角（类FPS），魔法门7、8都可高清（[GrayFace所有魔法门补丁和工具的英文主页](https://grayface.github.io/mm/)；[GitHub上代码库](https://github.com/GrayFace/Misc)）
@@ -11,7 +11,7 @@
 ## 魔法门678整合版的下载地址和使用方法
 [魔法门678整合版英文讨论原帖](https://www.celestialheavens.com/forum/10/16657)（内有具体介绍和MEGA网盘下载）；[贴吧网友1qwop0上传](https://tieba.baidu.com/p/6038711539)在了百度网盘（[进入网盘](https://pan.baidu.com/s/1PxPHLD0wyNrMgUjLQrc8PA)；提取码：j6xv）方便国内玩家下载。
 
-MM678 Merged.zip是整合版文件（更新于2019年9月22日，之前的必须重新下载），MM678 Patch 08.10.2019.zip是后来补充的更新文件（更新于2019年10月8日，之前的必须重新下载）。解压MM678 Merged.zip，再解压MM678 Patch 08.10.2019.zip将这些文件复制到前者解压出来的文件夹中，覆盖原文件即可。
+①MM678 Merged.zip是整合版文件，②MM678 Patch 08.10.2019.zip是后来补充的更新文件。解压①，再解压②到①解压出来的文件夹中，覆盖原文件即可。如需汉化，请下载并解压下述的③MM8_GrayFace_zh_CN.zip，同样覆盖前述文件。
 
 ## 语言包下载地址
 GitHub或百度网盘任选。最新简体中文语言文件版本号：v1.2.1
@@ -151,10 +151,5 @@ Ctrl+F1打开控制台
 ![魔法门678整合版简体中文版截图1](https://github.com/might-and-magic/mm678-i18n/raw/master/doc/img/mmerge_zhcn_1.jpg)
 ![魔法门678整合版简体中文版截图2](https://github.com/might-and-magic/mm678-i18n/raw/master/doc/img/mmerge_zhcn_2.jpg)
 
-## Todo
-* 怪物强化公式再换换？
-* 中文视频可能放进来？
-* 魔法门7、6的灰脸补丁的简体中文汉化包，以及全部的繁体汉化包
-
 ## 版权
-版权声明见[LICENSE文件](https://github.com/might-and-magic/mm678-i18n/blob/master/LICENSE)：代码使用MIT License；魔法门游戏文件版权属育碧公司，合理使用，不含游戏主体；GrayFace的补丁和工具见[其LICENSE文件](https://github.com/might-and-magic/mm678-i18n/blob/master/LICENSE)。
+版权声明见[LICENSE文件](https://github.com/might-and-magic/mm678-i18n/blob/master/LICENSE)：代码使用MIT License；“魔法门”商标和魔法门游戏文件版权属育碧公司，合理使用，不含游戏主体；GrayFace的补丁和工具见[其LICENSE文件](https://github.com/might-and-magic/mm678-i18n/blob/master/LICENSE)。
