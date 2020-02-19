@@ -147,9 +147,9 @@ Ctrl+F1打开控制台
 * [2020-02-12] v1.2.1：修复文字中的“{}”符号
 
 ## 截图
-![魔法门678整合版简体中文版截图0](https://github.com/might-and-magic/mm678-i18n/raw/master/doc/img/mmerge_zhcn_0.jpg)
-![魔法门678整合版简体中文版截图1](https://github.com/might-and-magic/mm678-i18n/raw/master/doc/img/mmerge_zhcn_1.jpg)
-![魔法门678整合版简体中文版截图2](https://github.com/might-and-magic/mm678-i18n/raw/master/doc/img/mmerge_zhcn_2.jpg)
+![魔法门678整合版简体中文版截图0](https://github.com/might-and-magic/mm678-i18n/raw/master/docs/img/mmerge_zhcn_0.jpg)
+![魔法门678整合版简体中文版截图1](https://github.com/might-and-magic/mm678-i18n/raw/master/docs/img/mmerge_zhcn_1.jpg)
+![魔法门678整合版简体中文版截图2](https://github.com/might-and-magic/mm678-i18n/raw/master/docs/img/mmerge_zhcn_2.jpg)
 
 ## 版权
 版权声明见[LICENSE文件](https://github.com/might-and-magic/mm678-i18n/blob/master/LICENSE)：代码使用MIT License；“魔法门”商标和魔法门游戏文件版权属育碧公司，合理使用，不含游戏主体；GrayFace的补丁和工具见[其LICENSE文件](https://github.com/might-and-magic/mm678-i18n/blob/master/LICENSE)。
