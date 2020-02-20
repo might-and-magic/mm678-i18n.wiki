@@ -14,10 +14,10 @@
 ①MM678 Merged.zip是整合版文件，②MM678 Patch 08.10.2019.zip是后来补充的更新文件。解压①，再解压②到①解压出来的文件夹中，覆盖原文件即可。如需汉化，请下载并解压下述的③MM8_GrayFace_zh_CN.zip，同样覆盖前述文件。
 
 ## 语言包下载地址
-GitHub或百度网盘任选。最新简体中文语言文件版本号：v1.2.1
+GitHub或百度网盘任选。最新简体中文语言文件版本号：v1.2.2
 ### GitHub下载
-* [MMMerge_zh_CN.zip（魔法门678整合版简体中文汉化包）](https://github.com/might-and-magic/mm678-i18n/releases/download/1.2.1/MMMerge_zh_CN.zip)
-* [MM8_GrayFace_zh_CN.zip（魔法门8灰脸补丁简体中文汉化包）](https://github.com/might-and-magic/mm678-i18n/releases/download/1.2.1/MM8_GrayFace_zh_CN.zip)
+* [MMMerge_zh_CN.zip（魔法门678整合版简体中文汉化包）](https://github.com/might-and-magic/mm678-i18n/releases/download/1.2.2/MMMerge_zh_CN.zip)
+* [MM8_GrayFace_zh_CN.zip（魔法门8灰脸补丁简体中文汉化包）](https://github.com/might-and-magic/mm678-i18n/releases/download/1.2.2/MM8_GrayFace_zh_CN.zip)
 ### 百度网盘下载
 [百度网盘链接](https://pan.baidu.com/s/1WlMmiIiv8t45FccP94_fUw)（长期链接，更新了的话还是在这个链接里面下载。整合版及MM8的汉化包都在里面）。提取码：wxd3
 
@@ -145,6 +145,7 @@ Ctrl+F1打开控制台
 * [2020-02-04] v1.1.1：修复了setPlayerName()的问题；主题和选项画面、三大陆图等加中文，MM8 logo换掉；解决翡翠岛上NPC对话无法翻译的问题
 * [2020-02-12] v1.2：统一职业、技能、属性、魔法、生物、物品、词缀、地图等的翻译；全部译完；MM6翻译使用“完美版”；NPCText.txt根据整合版修改；修复了mm?lang.ini中的中文的显示问题；MM8Setup.Exe的汉化和修图
 * [2020-02-12] v1.2.1：修复文字中的“{}”符号
+* [2020-02-21] v1.2.2：技能专家大师描述检查统一；火炬加点数问题修复；火炬名；“游侠/武士”（Paladin）改为“圣武士”
 
 ## 截图
 ![魔法门678整合版简体中文版截图0](https://github.com/might-and-magic/mm678-i18n/raw/master/docs/img/mmerge_zhcn_0.jpg)
